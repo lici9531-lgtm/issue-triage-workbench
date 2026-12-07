@@ -1,0 +1,11 @@
+# 环境变量与密钥（绝不进 Git！）
+.env
+.env.*
+!.env.example
+
+# Python 缓存与虚拟环境
+__pycache__/
+*.py[oc]
+.venv/
+.pytest_cache/
+.ruff_cache/
